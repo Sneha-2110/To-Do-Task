@@ -34,7 +34,7 @@ def  mark_done():
                 print("List is Empty")
         else:
                 try:
-                    search = int(input("Enter the Task Nmber That You Want to Mark As Done: "))-1
+                    search = int(input("Enter the Task Number That You Want to Mark As Done: "))-1
                     if 0 <= search <len(todo_list):
                         todo_list[search]['Status'] ="Done"
                         print(f"Task todo list has been marked as done")
